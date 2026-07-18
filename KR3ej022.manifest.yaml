@@ -33,18 +33,18 @@ assets:
   - {seq: 14, filename: KR3ej022_014.yaml, hash: 'sha256:25a24131b75cf592940c07b3ea7513a214dd6a27ed12252700ab627130ba85d6'}
   markers:
   - {seq: 1, role: markers, filename: assets/KR3ej022_001.markers.yaml, hash: 'sha256:29bc6cb52d415f7f6dbd9ac5ffe1d74174ac274fa7c8319b54083ce26dd3a0c0'}
-  - {seq: 2, role: markers, filename: assets/KR3ej022_002.markers.yaml, hash: 'sha256:27c5cdff84261f3bbdb70bb1e33a77966b46763b2f4107b5b48741a3c985dbb2'}
-  - {seq: 3, role: markers, filename: assets/KR3ej022_003.markers.yaml, hash: 'sha256:b9c2a1a474112f3e7425d101733bc9e2be8c494dc6b3b96f708c5dea55ec1d0a'}
-  - {seq: 4, role: markers, filename: assets/KR3ej022_004.markers.yaml, hash: 'sha256:bc2b42aa309c5e745cab6044a01080440d7088e5edf4098021f12a54e3f136a5'}
-  - {seq: 5, role: markers, filename: assets/KR3ej022_005.markers.yaml, hash: 'sha256:f0ea37a2a94072ce152e62a87ea162b12d7d18dddae086436bdbacac9eb7eec6'}
+  - {seq: 2, role: markers, filename: assets/KR3ej022_002.markers.yaml, hash: 'sha256:d675552cc10edc4433d979ddf5a954af56453d6374b0841cd691edd71d25bd82'}
+  - {seq: 3, role: markers, filename: assets/KR3ej022_003.markers.yaml, hash: 'sha256:dc99b25a1b7cced060c1435386d68cfdc5c1e289d6587db6c24de5e8f62c16f8'}
+  - {seq: 4, role: markers, filename: assets/KR3ej022_004.markers.yaml, hash: 'sha256:f209721c8133b751d041b44375bb428a9a9c09f5443c4a2c81867f94862e1e22'}
+  - {seq: 5, role: markers, filename: assets/KR3ej022_005.markers.yaml, hash: 'sha256:905f554c751ec6cf01272370329c77cc86abd4c0131a44d7b641909c08d2c490'}
   - {seq: 6, role: markers, filename: assets/KR3ej022_006.markers.yaml, hash: 'sha256:336d86731494fada6f60d3d0444c98bc29cfd105e80a3b152b7ef6abd3b69da9'}
-  - {seq: 7, role: markers, filename: assets/KR3ej022_007.markers.yaml, hash: 'sha256:c8de99b769a9cde9d6bc5e910e2084c005874284365876fabdd981bee57300ed'}
-  - {seq: 8, role: markers, filename: assets/KR3ej022_008.markers.yaml, hash: 'sha256:d1e8599959768aa942cd751229e44c241a1437706ac7b7c529af95d8500c3f84'}
-  - {seq: 9, role: markers, filename: assets/KR3ej022_009.markers.yaml, hash: 'sha256:210efdc57eed8b648d5d7110488b75b58dfe8e1a8c01c1962c949ab8e34cf722'}
-  - {seq: 10, role: markers, filename: assets/KR3ej022_010.markers.yaml, hash: 'sha256:6a4128eac001b85b3a15bcbbb9d17be4bae9c582e1c2dd76bbb56455933ef00d'}
-  - {seq: 11, role: markers, filename: assets/KR3ej022_011.markers.yaml, hash: 'sha256:f5408c4a70b0df889b92573ffe89fc9325ec4ff81dd1239e4bbcd937a1fddc5b'}
-  - {seq: 12, role: markers, filename: assets/KR3ej022_012.markers.yaml, hash: 'sha256:cce8b1bddce5e99f6270f71d91d5c56a9de1f00d29945b23498a67744f29dfe0'}
-  - {seq: 13, role: markers, filename: assets/KR3ej022_013.markers.yaml, hash: 'sha256:50565384f03115dfdbbe7e09fd5987dd2e16bcfa7d7b0bb13c369631b779b8b9'}
+  - {seq: 7, role: markers, filename: assets/KR3ej022_007.markers.yaml, hash: 'sha256:ce2788679b3ef59a5c71b34d47a63708a0b33c6e017fe26ef9064d28879efc39'}
+  - {seq: 8, role: markers, filename: assets/KR3ej022_008.markers.yaml, hash: 'sha256:880cefa60bef0ec2b405e4a08942a50cb3be66cb127fd1e6be6044bba31d2f58'}
+  - {seq: 9, role: markers, filename: assets/KR3ej022_009.markers.yaml, hash: 'sha256:9097d1d82eb51d9e61f7f6929ae9279c57b5f4a573e7785a51e01a7bb0fbf6f2'}
+  - {seq: 10, role: markers, filename: assets/KR3ej022_010.markers.yaml, hash: 'sha256:67b77f3d1a7ec90733011ebbc54a400b6db425fd23de20c19100951a1ab35290'}
+  - {seq: 11, role: markers, filename: assets/KR3ej022_011.markers.yaml, hash: 'sha256:77c3f73dd2760ee0d6c436be2f8409daa83931a554111ae5dd3f483e6831d980'}
+  - {seq: 12, role: markers, filename: assets/KR3ej022_012.markers.yaml, hash: 'sha256:33dde80c8e7b642c5144a6b7a26d40bafb59833b8d6a3179c89ace5c71aad19c'}
+  - {seq: 13, role: markers, filename: assets/KR3ej022_013.markers.yaml, hash: 'sha256:280d697b76b65da87c3dbc19b11dfb7a1c1a68b61af4201c33b42b49d0c84327'}
   - {seq: 14, role: markers, filename: assets/KR3ej022_014.markers.yaml, hash: 'sha256:bcefd38eb4fedb556e517111f0053ddc644e644d11de819d7949defb92139519'}
 table_of_contents:
 - ref:
@@ -907,7 +907,7 @@ table_of_contents:
   label: 痘家應用藥性雜症附
   type: section
   level: 2
-hash: sha256:a8f71897141a1d034f089ece8a8e76c2c808cad3f0e3fda777ac7a4fcd50012c
+hash: sha256:e9276b1fc03b03c6e069d722fa0b5b0798f14d398aadc24a4915bc3eb86d96ab
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
