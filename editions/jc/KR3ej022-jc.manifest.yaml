@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 1, filename: KR3ej022_001-jc.yaml, hash: 'sha256:6bc31216c8e0ce21a1eaf5b1942df77f01093a117ea76ed4b1fb9cad8746a77b'}
+  - {seq: 1, filename: KR3ej022_001-jc.yaml, hash: 'sha256:baf81c0ffec2cd0148d531de4ee1f7230bc4b126afaccac495522f4500b8b6cc'}
   - {seq: 2, filename: KR3ej022_002-jc.yaml, hash: 'sha256:3bf0898c6e43e8389ad9e3e47a9c6a01c085268d1c73dc85aac9846e1932d05d'}
   - {seq: 3, filename: KR3ej022_003-jc.yaml, hash: 'sha256:ea62374e11c745fe51f6f9cc65924a2b7f63be862825110d7e0b083f65421673'}
   - {seq: 4, filename: KR3ej022_004-jc.yaml, hash: 'sha256:cb98809a5d175d0c80fc68db34114edf5475e6d159c916320dbc1614e4008556'}
@@ -32,7 +32,7 @@ assets:
   - {seq: 13, filename: KR3ej022_013-jc.yaml, hash: 'sha256:049c21b6d446f1f5ac082ea50b7219f40ba25282f5a60ed59161ac2e2bde3355'}
   - {seq: 14, filename: KR3ej022_014-jc.yaml, hash: 'sha256:698fc3aa68699617e428c9cf0c180e8a621f50ca1adfeabd56c788faff83c7ca'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ej022_001-jc.markers.yaml, hash: 'sha256:44e19614a03e40f38abbba88895bf7b8c537be77138baf53729190ed0a08cff0'}
+  - {seq: 1, role: markers, filename: assets/KR3ej022_001-jc.markers.yaml, hash: 'sha256:46761edf8692115168ba07fcbdd3239287e3540f5d5f753b16ed9a364c1b4b3b'}
   - {seq: 2, role: markers, filename: assets/KR3ej022_002-jc.markers.yaml, hash: 'sha256:894141cceba65ba7da30fed082f7729bdb94710d64074071d291213230eca3c8'}
   - {seq: 3, role: markers, filename: assets/KR3ej022_003-jc.markers.yaml, hash: 'sha256:a338ef4651b601fb0c119650e9d8e56c695ec402c6cc21c4616be22979c6a164'}
   - {seq: 4, role: markers, filename: assets/KR3ej022_004-jc.markers.yaml, hash: 'sha256:6fd577c2b6838a70fdac1b3f683853e050dc78740d6ecbbd4fa93b02e4a4f1e0'}
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ej022_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 499
   label: 張序
@@ -907,4 +907,4 @@ table_of_contents:
   label: 痘家應用藥性雜症附
   type: section
   level: 2
-hash: sha256:8b31fc8cb99b0ae0e17ffa8cd2fe901eb1c7e9eb64f1cfdab90ef7a35d99e723
+hash: sha256:905b992bed2f19a7c1082a89a8a706ccb0d784d73e45768c4629891e45030c6d

@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3ej022_001.yaml, hash: 'sha256:e9568a73ad073768f49dfebea8fa3976bc13be80c6e507019636485bb0d8b884'}
+  - {seq: 1, filename: KR3ej022_001.yaml, hash: 'sha256:f322ac833e8b8b58caa7023d412039fe8e12d15d241e418840de709aa311f10c'}
   - {seq: 2, filename: KR3ej022_002.yaml, hash: 'sha256:da4b273554f91e0184771d0609a76907094b210c6ff8473bfefd81993308dd1a'}
   - {seq: 3, filename: KR3ej022_003.yaml, hash: 'sha256:b012f9a35df0c48f88e954dfa14031e301c8e297b677403da2e295b1c9ec9ab0'}
   - {seq: 4, filename: KR3ej022_004.yaml, hash: 'sha256:3cc6e311f5a373e5ff1258fd4accb90cd6690dd27a92b9c2765e210e0bb2ba0d'}
@@ -32,7 +32,7 @@ assets:
   - {seq: 13, filename: KR3ej022_013.yaml, hash: 'sha256:fbee9f377d480b1bfb252758a41a70efc626f19f8fdf90a7ff345fb1aee8c354'}
   - {seq: 14, filename: KR3ej022_014.yaml, hash: 'sha256:25a24131b75cf592940c07b3ea7513a214dd6a27ed12252700ab627130ba85d6'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3ej022_001.markers.yaml, hash: 'sha256:29bc6cb52d415f7f6dbd9ac5ffe1d74174ac274fa7c8319b54083ce26dd3a0c0'}
+  - {seq: 1, role: markers, filename: assets/KR3ej022_001.markers.yaml, hash: 'sha256:8ee0d2494a68c53aa8fd5f02f55aa4160759aea30ebf0964891b0c96d3ab208c'}
   - {seq: 2, role: markers, filename: assets/KR3ej022_002.markers.yaml, hash: 'sha256:d675552cc10edc4433d979ddf5a954af56453d6374b0841cd691edd71d25bd82'}
   - {seq: 3, role: markers, filename: assets/KR3ej022_003.markers.yaml, hash: 'sha256:dc99b25a1b7cced060c1435386d68cfdc5c1e289d6587db6c24de5e8f62c16f8'}
   - {seq: 4, role: markers, filename: assets/KR3ej022_004.markers.yaml, hash: 'sha256:f209721c8133b751d041b44375bb428a9a9c09f5443c4a2c81867f94862e1e22'}
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 1
     marker_id: KR3ej022_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 499
   label: 張序
@@ -907,7 +907,7 @@ table_of_contents:
   label: 痘家應用藥性雜症附
   type: section
   level: 2
-hash: sha256:e9276b1fc03b03c6e069d722fa0b5b0798f14d398aadc24a4915bc3eb86d96ab
+hash: sha256:6b301d6750fa39e9e3cc66ff22ff2669dea4a7f5441fdac080b2a4f9f781ee05
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
